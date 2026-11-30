@@ -12,12 +12,12 @@
       "streak": "W7"
     },
     "patriots": {
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC East",
-      "streak": "L2"
+      "streak": "W1"
     },
     "jets": {
       "wins": 4,
@@ -53,11 +53,11 @@
     },
     "browns": {
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC North",
-      "streak": "W1"
+      "streak": "L1"
     },
     "ravens": {
       "wins": 4,
@@ -116,20 +116,20 @@
       "streak": "L1"
     },
     "raiders": {
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC West",
-      "streak": "L3"
+      "streak": "W1"
     },
     "chargers": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC West",
-      "streak": "L1"
+      "streak": "L2"
     },
     "giants": {
       "wins": 7,
@@ -140,12 +140,12 @@
       "streak": "W2"
     },
     "commanders": {
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "ties": 1,
       "divisionRank": 2,
       "division": "NFC East",
-      "streak": "W2"
+      "streak": "W3"
     },
     "cowboys": {
       "wins": 5,
@@ -228,12 +228,12 @@
       "streak": "L3"
     },
     "49ers": {
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC West",
-      "streak": "W3"
+      "streak": "W4"
     },
     "rams": {
       "wins": 7,
@@ -245,19 +245,19 @@
     },
     "seahawks": {
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC West",
-      "streak": "W2"
+      "streak": "L1"
     },
     "cardinals": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC West",
-      "streak": "L3"
+      "streak": "L4"
     }
   }
 }
