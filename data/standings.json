@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-29",
+  "lastFetched": "2026-11-30",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -20,28 +20,28 @@
       "streak": "L2"
     },
     "jets": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC East",
-      "streak": "W1"
+      "streak": "W2"
     },
     "dolphins": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC East",
-      "streak": "L4"
+      "streak": "L5"
     },
     "bengals": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC North",
-      "streak": "L1"
+      "streak": "W1"
     },
     "steelers": {
       "wins": 7,
@@ -61,43 +61,43 @@
     },
     "ravens": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC North",
-      "streak": "L6"
+      "streak": "L7"
     },
     "jaguars": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC South",
-      "streak": "L1"
+      "streak": "W1"
     },
     "texans": {
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC South",
-      "streak": "W1"
+      "streak": "W2"
     },
     "colts": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC South",
-      "streak": "L1"
+      "streak": "L2"
     },
     "titans": {
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC South",
-      "streak": "L4"
+      "streak": "L5"
     },
     "broncos": {
       "wins": 8,
@@ -132,12 +132,12 @@
       "streak": "L1"
     },
     "giants": {
-      "wins": 6,
+      "wins": 7,
       "losses": 3,
       "ties": 1,
       "divisionRank": 1,
       "division": "NFC East",
-      "streak": "W1"
+      "streak": "W2"
     },
     "commanders": {
       "wins": 4,
@@ -180,12 +180,12 @@
       "streak": "L1"
     },
     "vikings": {
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC North",
-      "streak": "L1"
+      "streak": "W1"
     },
     "packers": {
       "wins": 6,
@@ -213,19 +213,19 @@
     },
     "falcons": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC South",
-      "streak": "L3"
+      "streak": "L4"
     },
     "saints": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC South",
-      "streak": "L2"
+      "streak": "L3"
     },
     "49ers": {
       "wins": 9,
