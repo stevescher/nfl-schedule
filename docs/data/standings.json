@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-30",
+  "lastFetched": "2026-12-01",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -196,20 +196,20 @@
       "streak": "L2"
     },
     "panthers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC South",
-      "streak": "W2"
+      "streak": "W3"
     },
     "buccaneers": {
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC South",
-      "streak": "L2"
+      "streak": "L3"
     },
     "falcons": {
       "wins": 3,
