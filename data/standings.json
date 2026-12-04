@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-03",
+  "lastFetched": "2026-12-04",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -99,15 +99,15 @@
       "division": "AFC South",
       "streak": "L5"
     },
-    "broncos": {
-      "wins": 8,
+    "chiefs": {
+      "wins": 9,
       "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC West",
-      "streak": "L1"
+      "streak": "W1"
     },
-    "chiefs": {
+    "broncos": {
       "wins": 8,
       "losses": 3,
       "ties": 0,
@@ -237,11 +237,11 @@
     },
     "rams": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC West",
-      "streak": "W5"
+      "streak": "L1"
     },
     "seahawks": {
       "wins": 6,
