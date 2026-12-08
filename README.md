@@ -92,8 +92,15 @@ Each run:
      corrects `date`, `kickoffLocal` and `network` when ESPN differs. Only
      networks it can map unambiguously (FOX, CBS, NBC, ESPN, ESPN/ABC,
      Prime Video, Netflix, NFL Network) are applied, and ESPN's midnight-ET
-     "time not set" placeholder is ignored. It does not touch
-     `isPrimetimeOrSpecial`.
+     "time not set" placeholder is ignored. This also fills the Week 17/18
+     `null` placeholders once ESPN has a real kickoff inside the window. It
+     does not touch `isPrimetimeOrSpecial`.
+   - **Postseason:** reads ESPN's playoff scoreboard (`seasontype=3`, weeks
+     1-3 and 5; week 4 is the Pro Bowl and is skipped). As soon as ESPN
+     names both teams in a matchup, it adds the game to both teams' files
+     (see "Postseason games" below), then fills the kickoff time and network
+     whenever ESPN has a real time (no 14-day window) and adds `result`
+     when final. Eliminated teams get nothing.
 3. If any team file changed, `node generate-ics.mjs` regenerates the `.ics`
    feeds and the published data under `docs/`. It is skipped otherwise,
    since it bumps DTSTAMP on every feed.
@@ -121,11 +128,13 @@ node validate.mjs            # file checks + ESPN cross-check
 node validate.mjs --offline  # file checks only, no network
 ```
 
-- **File checks:** each team has weeks 1-18 with one bye, and every game
-  agrees with the opponent's file (date, kickoff, timezone, network,
+- **File checks:** each team has weeks 1-18 with one bye, playoff games
+  have a valid round, and every game (regular season and playoffs) agrees
+  with the opponent's file (date, kickoff, timezone, network,
   opposite home/away, mirrored score).
-- **ESPN cross-check:** every regular-season game against ESPN's
-  scoreboard: opponent, home/away, date, kickoff, network, final score,
+- **ESPN cross-check:** every game against ESPN's regular-season and
+  playoff scoreboards, including playoff matchups missing from a file:
+  opponent, home/away, date, kickoff, network, final score,
   and any game still without a score 18 hours after kickoff. Unannounced
   slots (null date) are skipped. Before kickoff, `ESPN/ABC` is accepted
   when ESPN lists only `ESPN`, because the ABC simulcast is often listed
@@ -138,15 +147,29 @@ said "away"), the ESPN check catches all of them.
 
 ### Not automated
 
-- **Postseason.** `postseason` in each team file is a placeholder and
-  `update-schedule.mjs` only reads `seasontype=2` (regular season). Playoff
-  games must be added by hand (or the script extended) once the bracket is set.
-- **Week 17/18 `null` placeholders** (date/time/network not yet announced)
-  are only filled by hand; the script updates games that already have a
-  date, within the 14-day flex window.
+- **Week 17/18 `null` placeholders** are filled only once they fall inside
+  the 14-day window; before that they stay TBD unless edited by hand.
 - **Source:** ESPN only. If ESPN is wrong, the calendars will be wrong too.
 - **Schedule structure** (new opponents, home/away, bye weeks) is never
   changed automatically; edit the data file and run `node generate-ics.mjs`.
+
+### Postseason games
+
+Playoff games are added to each team's `games` list in the same one-line
+format, with `seasonType: "postseason"`, ESPN's playoff week number (1 Wild
+Card, 2 Divisional, 3 Conference Championship, 5 Super Bowl) and a `round`
+field. The calendar title shows the round (`Bills @ Broncos (Divisional)`)
+and the page shows WC, DIV, CONF or SB in the week column. The Super Bowl is
+a neutral-site game; its `homeAway` is ESPN's designation and the venue goes
+in `isPrimetimeOrSpecial`. The `postseason` placeholder object is left as
+is; the page only shows its note when a team has no playoff games.
+
+To test without live data, both `update-schedule.mjs` and `validate.mjs`
+accept `NFL_SEASON`, `NFL_DATA_DIR` and `ESPN_FIXTURE_DIR` (saved ESPN
+responses named `<seasontype>-<week>.json`), and `update-schedule.mjs`
+accepts `--only=regular` or `--only=postseason`. The postseason code was
+tested by replaying ESPN's 2025 playoffs (bracket set with some times TBD,
+then every round through the Super Bowl) against a copy of the data.
 
 ### History
 

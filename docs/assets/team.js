@@ -213,7 +213,10 @@ function buildRow(g) {
     resultHtml = '<div class="result-line ' + (won ? 'win' : lost ? 'loss' : '') + '">' + g.result + '</div>';
   }
 
-  const weekLabel = g.week === 0 ? 'HOF' : g.week;
+  const ROUND_LABELS = { 'Wild Card': 'WC', 'Divisional': 'DIV', 'Conference Championship': 'CONF', 'Super Bowl': 'SB' };
+  const weekLabel = g.seasonType === 'postseason'
+    ? '<abbr title="' + (g.round || 'Playoffs') + '">' + (ROUND_LABELS[g.round] || 'P') + '</abbr>'
+    : g.week === 0 ? 'HOF' : g.week;
 
   tr.innerHTML =
     '<td class="col-week">' + weekLabel + '</td>' +

@@ -141,7 +141,7 @@ function buildEvent(game, dtstamp, team, uidSuffix) {
   const opponent = game.opponent;
   const teamShortName = team.name; // e.g. "Bills"
   const verb = game.homeAway === "home" ? "vs." : "@";
-  const seasonTag = game.seasonType === "preseason" ? " (Preseason)" : game.seasonType === "postseason" ? " (Playoffs)" : "";
+  const seasonTag = game.seasonType === "preseason" ? " (Preseason)" : game.seasonType === "postseason" ? ` (${game.round ?? "Playoffs"})` : "";
   const summary = `${teamShortName} ${verb} ${opponent}${seasonTag}`;
 
   const dtstart = toUtcIcsTimestamp(game.date, game.kickoffLocal, 0);
