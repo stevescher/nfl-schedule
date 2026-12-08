@@ -75,9 +75,16 @@ for (let week = 1; week <= 18; week++) {
         } else if (m[1] !== res) {
           console.warn(`MISMATCH ${me.slug} wk${week}: file "${m[1]}" vs ESPN "${res}" (left alone)`);
         }
-      } else if (status === "STATUS_SCHEDULED" && line.includes('"flexEligible": true') && et.date >= todayET && et.date <= horizon) {
-        const cur = Object.fromEntries(["date", "kickoffLocal", "network"].map((k) => [k, (line.match(new RegExp(`"${k}": (?:"([^"]*)"|null)`)) ?? [])[1] ?? null]));
+      } else if (status === "STATUS_SCHEDULED" && et.time !== "00:00" && et.date >= todayET && et.date <= horizon) {
+        // Any game in the window, not only flexEligible ones: a primetime game
+        // can be flexed OUT (Patriots-Chargers, Week 12), and those are marked
+        // flexEligible: false. ESPN shows an unscheduled game at midnight ET,
+        // which is a placeholder, not a kickoff.
+        const get = (k) => (line.match(new RegExp(`"${k}": (?:"([^"]*)"|null)`)) ?? [])[1] ?? null;
+        const cur = Object.fromEntries(["date", "kickoffLocal", "network"].map((k) => [k, get(k)]));
         const want = { date: et.date, kickoffLocal: et.time, network };
+        // A streaming-only game keeps its service in `streaming`, so that counts as a match.
+        if (network && get("streaming") === network) want.network = null;
         const diffs = Object.keys(want).filter((k) => want[k] && want[k] !== cur[k]);
         for (const k of diffs) line = line.replace(new RegExp(`"${k}": (?:"[^"]*"|null)`), `"${k}": "${want[k]}"`);
         if (diffs.length) changes.push(`${me.slug} wk${week} flex: ${diffs.map((k) => `${k} ${cur[k]} -> ${want[k]}`).join(", ")}`);

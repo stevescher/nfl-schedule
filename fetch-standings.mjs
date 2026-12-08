@@ -63,7 +63,12 @@ async function main() {
   const unmatched = [];
 
   for (const division of divisions) {
-    const entries = division.standings.entries;
+    // ESPN does not return a division's entries in standings order (it put
+    // the 1-11 Dolphins first in the AFC East). Sort by conference playoff
+    // seed, which already applies the NFL tiebreakers; within one division
+    // the seed order is the division order.
+    const seed = (entry) => Number(entry.stats.find((s) => s.name === "playoffSeed")?.value ?? 99);
+    const entries = [...division.standings.entries].sort((a, b) => seed(a) - seed(b));
     entries.forEach((entry, index) => {
       const abbr = entry.team.abbreviation;
       const slug = byAbbreviation.get(abbr) ?? byAbbreviation.get(ESPN_ABBREVIATION_ALIASES[abbr]);
