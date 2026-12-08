@@ -18,7 +18,7 @@ const teams = JSON.parse(readFileSync(join(dir, "data", "teams.json"), "utf8")).
 const slugByFullName = Object.fromEntries(teams.map((t) => [t.fullName, t.slug]));
 const nameBySlug = Object.fromEntries(teams.map((t) => [t.slug, t]));
 
-const NETWORKS = { fox: "FOX", cbs: "CBS", nbc: "NBC", "nfl net": "NFL Network", "prime video": "Prime Video", netflix: "Netflix", "espn,abc": "ESPN/ABC" };
+const NETWORKS = { fox: "FOX", cbs: "CBS", nbc: "NBC", "nfl net": "NFL Network", "prime video": "Prime Video", netflix: "Netflix", espn: "ESPN", "espn,abc": "ESPN/ABC" };
 const mapNetwork = (names) => {
   const key = names.map((n) => n.toLowerCase()).filter((n) => n !== "disney+" && n !== "espn deportes").join(",");
   return NETWORKS[key] ?? NETWORKS[key.split(",")[0]] ?? null;

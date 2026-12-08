@@ -56,3 +56,9 @@ jobs:
           git add -A
           git commit -m "Auto-update standings/schedule $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+      - name: Validate schedule data
+        # Runs after the commit so good updates still ship. Fails the run (and
+        # GitHub emails the repo owner) if the team files disagree with each
+        # other or with ESPN. Details: validate.mjs.
+        run: node validate.mjs

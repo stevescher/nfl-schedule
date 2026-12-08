@@ -87,10 +87,12 @@ Each run:
    - **Scores:** adds `result` (e.g. `"Bears lost 7-31"`, own score first)
      to finished games that don't have one. An existing `result` is never
      overwritten; a disagreement is only logged as a `MISMATCH` warning.
-   - **Flex changes:** for `flexEligible` games in the next 14 days,
+   - **Flex changes:** for every scheduled game in the next 14 days (not
+     only `flexEligible` ones, since primetime games can be flexed out),
      corrects `date`, `kickoffLocal` and `network` when ESPN differs. Only
-     networks it can map unambiguously (FOX, CBS, NBC, ESPN/ABC, Prime
-     Video, Netflix, NFL Network) are applied. It does not touch
+     networks it can map unambiguously (FOX, CBS, NBC, ESPN, ESPN/ABC,
+     Prime Video, Netflix, NFL Network) are applied, and ESPN's midnight-ET
+     "time not set" placeholder is ignored. It does not touch
      `isPrimetimeOrSpecial`.
 3. If any team file changed, `node generate-ics.mjs` regenerates the `.ics`
    feeds and the published data under `docs/`. It is skipped otherwise,
@@ -98,12 +100,41 @@ Each run:
 4. If anything changed, the workflow commits and pushes to `main`, and
    GitHub Pages redeploys nfl.stevescher.com (usually 1-2 minutes). If
    nothing changed there is no commit.
+5. `node validate.mjs` checks the data (see "Validation" below). It runs
+   after the commit, so good updates still ship; a problem fails the run.
 
-So a score is typically live within about 15 minutes of ESPN marking the
-game final, plus the Pages deploy. Calendar apps re-fetch subscribed `.ics`
+GitHub does not honor the 15-minute schedule: in practice the workflow runs
+about three times a day (measured December 2026), so a score can take
+several hours to appear after ESPN marks the game final, plus the Pages
+deploy. Calendar apps re-fetch subscribed `.ics`
 feeds on their own schedule (often hours), which we don't control.
 
 A failed run emails the repo owner via GitHub's normal Actions notifications.
+
+### Validation
+
+`validate.mjs` exits non-zero if it finds a problem. Run it locally after
+any hand edit:
+
+```bash
+node validate.mjs            # file checks + ESPN cross-check
+node validate.mjs --offline  # file checks only, no network
+```
+
+- **File checks:** each team has weeks 1-18 with one bye, and every game
+  agrees with the opponent's file (date, kickoff, timezone, network,
+  opposite home/away, mirrored score).
+- **ESPN cross-check:** every regular-season game against ESPN's
+  scoreboard: opponent, home/away, date, kickoff, network, final score,
+  and any game still without a score 18 hours after kickoff. Unannounced
+  slots (null date) are skipped. Before kickoff, `ESPN/ABC` is accepted
+  when ESPN lists only `ESPN`, because the ABC simulcast is often listed
+  late.
+
+It was added after a 2026-12-08 audit found 47 home/away errors, wrong
+kickoff times and a missed flex in the hand-compiled data; the file checks
+alone catch about half of those (pairs where both files said "home" or both
+said "away"), the ESPN check catches all of them.
 
 ### Not automated
 
