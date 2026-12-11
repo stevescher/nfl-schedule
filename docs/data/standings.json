@@ -13,11 +13,11 @@
     },
     "patriots": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC East",
-      "streak": "W2"
+      "streak": "L1"
     },
     "jets": {
       "wins": 4,
@@ -171,21 +171,21 @@
       "division": "NFC North",
       "streak": "W7"
     },
-    "lions": {
-      "wins": 9,
+    "vikings": {
+      "wins": 10,
       "losses": 3,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC North",
-      "streak": "W1"
+      "streak": "W3"
     },
-    "vikings": {
+    "lions": {
       "wins": 9,
       "losses": 3,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC North",
-      "streak": "W2"
+      "streak": "W1"
     },
     "packers": {
       "wins": 7,
