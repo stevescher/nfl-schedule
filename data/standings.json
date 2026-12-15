@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-14",
+  "lastFetched": "2026-12-15",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -43,21 +43,21 @@
       "division": "AFC North",
       "streak": "W1"
     },
-    "steelers": {
+    "browns": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC North",
       "streak": "W2"
     },
-    "browns": {
+    "steelers": {
       "wins": 8,
       "losses": 5,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC North",
-      "streak": "W2"
+      "streak": "L1"
     },
     "ravens": {
       "wins": 4,
@@ -68,12 +68,12 @@
       "streak": "L8"
     },
     "jaguars": {
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC South",
-      "streak": "L1"
+      "streak": "W1"
     },
     "texans": {
       "wins": 5,
