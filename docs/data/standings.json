@@ -125,11 +125,11 @@
     },
     "chargers": {
       "wins": 2,
-      "losses": 11,
+      "losses": 12,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC West",
-      "streak": "W1"
+      "streak": "L1"
     },
     "giants": {
       "wins": 7,
@@ -228,12 +228,12 @@
       "streak": "L5"
     },
     "49ers": {
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC West",
-      "streak": "W6"
+      "streak": "W7"
     },
     "seahawks": {
       "wins": 8,
