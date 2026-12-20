@@ -4,12 +4,12 @@
   "sourceLabel": "ESPN",
   "teams": {
     "bills": {
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC East",
-      "streak": "W1"
+      "streak": "W2"
     },
     "patriots": {
       "wins": 7,
@@ -165,11 +165,11 @@
     },
     "bears": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC North",
-      "streak": "W8"
+      "streak": "L1"
     },
     "lions": {
       "wins": 10,
