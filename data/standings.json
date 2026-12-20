@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-19",
+  "lastFetched": "2026-12-20",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -157,11 +157,11 @@
     },
     "eagles": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC East",
-      "streak": "L2"
+      "streak": "L3"
     },
     "bears": {
       "wins": 11,
@@ -236,12 +236,12 @@
       "streak": "W7"
     },
     "seahawks": {
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC West",
-      "streak": "W2"
+      "streak": "W3"
     },
     "rams": {
       "wins": 7,
