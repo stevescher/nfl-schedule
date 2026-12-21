@@ -172,20 +172,20 @@
       "streak": "L1"
     },
     "lions": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC North",
-      "streak": "W2"
+      "streak": "W3"
     },
     "vikings": {
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC North",
-      "streak": "W3"
+      "streak": "L1"
     },
     "packers": {
       "wins": 8,
