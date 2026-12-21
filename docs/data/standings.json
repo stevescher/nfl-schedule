@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-20",
+  "lastFetched": "2026-12-21",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -20,12 +20,12 @@
       "streak": "L1"
     },
     "jets": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC East",
-      "streak": "L1"
+      "streak": "W1"
     },
     "dolphins": {
       "wins": 1,
@@ -100,12 +100,12 @@
       "streak": "W1"
     },
     "broncos": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC West",
-      "streak": "W2"
+      "streak": "W3"
     },
     "chiefs": {
       "wins": 9,
@@ -117,11 +117,11 @@
     },
     "raiders": {
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC West",
-      "streak": "L1"
+      "streak": "L2"
     },
     "chargers": {
       "wins": 2,
@@ -149,11 +149,11 @@
     },
     "cowboys": {
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC East",
-      "streak": "L2"
+      "streak": "L3"
     },
     "eagles": {
       "wins": 4,
@@ -244,20 +244,20 @@
       "streak": "W3"
     },
     "rams": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC West",
-      "streak": "L2"
+      "streak": "W1"
     },
     "cardinals": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC West",
-      "streak": "W1"
+      "streak": "L1"
     }
   }
 }
