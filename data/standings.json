@@ -12,12 +12,12 @@
       "streak": "W2"
     },
     "patriots": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC East",
-      "streak": "L1"
+      "streak": "W1"
     },
     "jets": {
       "wins": 5,
@@ -109,11 +109,11 @@
     },
     "chiefs": {
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC West",
-      "streak": "L1"
+      "streak": "L2"
     },
     "raiders": {
       "wins": 5,
