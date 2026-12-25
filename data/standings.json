@@ -76,12 +76,12 @@
       "streak": "W2"
     },
     "texans": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC South",
-      "streak": "L3"
+      "streak": "W1"
     },
     "colts": {
       "wins": 4,
@@ -157,11 +157,11 @@
     },
     "eagles": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC East",
-      "streak": "L3"
+      "streak": "L4"
     },
     "bears": {
       "wins": 11,
