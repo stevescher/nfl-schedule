@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-25",
+  "lastFetched": "2026-12-26",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -164,12 +164,12 @@
       "streak": "L4"
     },
     "bears": {
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC North",
-      "streak": "L1"
+      "streak": "W1"
     },
     "lions": {
       "wins": 11,
@@ -189,11 +189,11 @@
     },
     "packers": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC North",
-      "streak": "W1"
+      "streak": "L1"
     },
     "panthers": {
       "wins": 8,
