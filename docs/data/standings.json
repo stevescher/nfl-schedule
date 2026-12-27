@@ -140,12 +140,12 @@
       "streak": "W1"
     },
     "commanders": {
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 1,
       "divisionRank": 2,
       "division": "NFC East",
-      "streak": "L1"
+      "streak": "W1"
     },
     "cowboys": {
       "wins": 5,
@@ -181,11 +181,11 @@
     },
     "vikings": {
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC North",
-      "streak": "L1"
+      "streak": "L2"
     },
     "packers": {
       "wins": 8,
