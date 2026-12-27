@@ -13,27 +13,27 @@
     },
     "patriots": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC East",
-      "streak": "W1"
+      "streak": "L1"
     },
     "jets": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC East",
-      "streak": "W1"
+      "streak": "W2"
     },
     "dolphins": {
       "wins": 1,
-      "losses": 13,
+      "losses": 14,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC East",
-      "streak": "L8"
+      "streak": "L9"
     },
     "bengals": {
       "wins": 10,
@@ -45,27 +45,27 @@
     },
     "steelers": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1,
       "divisionRank": 2,
       "division": "AFC North",
-      "streak": "-"
+      "streak": "L1"
     },
     "browns": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC North",
-      "streak": "L1"
+      "streak": "L2"
     },
     "ravens": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 1,
       "divisionRank": 4,
       "division": "AFC North",
-      "streak": "-"
+      "streak": "W1"
     },
     "jaguars": {
       "wins": 10,
@@ -124,12 +124,12 @@
       "streak": "L2"
     },
     "chargers": {
-      "wins": 2,
+      "wins": 3,
       "losses": 12,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC West",
-      "streak": "L1"
+      "streak": "W1"
     },
     "giants": {
       "wins": 8,
@@ -196,36 +196,36 @@
       "streak": "L1"
     },
     "panthers": {
-      "wins": 8,
+      "wins": 9,
       "losses": 6,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC South",
-      "streak": "W2"
+      "streak": "W3"
     },
     "buccaneers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC South",
-      "streak": "L1"
+      "streak": "W1"
     },
-    "falcons": {
-      "wins": 4,
+    "saints": {
+      "wins": 5,
       "losses": 10,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC South",
-      "streak": "W1"
+      "streak": "W2"
     },
-    "saints": {
+    "falcons": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC South",
-      "streak": "W1"
+      "streak": "L1"
     },
     "49ers": {
       "wins": 13,
@@ -253,11 +253,11 @@
     },
     "cardinals": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "divisionRank": 4,
       "division": "NFC West",
-      "streak": "L1"
+      "streak": "L2"
     }
   }
 }
