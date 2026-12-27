@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-26",
+  "lastFetched": "2026-12-27",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -36,12 +36,12 @@
       "streak": "L8"
     },
     "bengals": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC North",
-      "streak": "L1"
+      "streak": "W1"
     },
     "steelers": {
       "wins": 8,
@@ -85,11 +85,11 @@
     },
     "colts": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC South",
-      "streak": "L1"
+      "streak": "L2"
     },
     "titans": {
       "wins": 3,
