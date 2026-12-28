@@ -68,12 +68,12 @@
       "streak": "W1"
     },
     "jaguars": {
-      "wins": 10,
+      "wins": 11,
       "losses": 4,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC South",
-      "streak": "W2"
+      "streak": "W3"
     },
     "texans": {
       "wins": 6,
@@ -149,11 +149,11 @@
     },
     "cowboys": {
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "divisionRank": 3,
       "division": "NFC East",
-      "streak": "L3"
+      "streak": "L4"
     },
     "eagles": {
       "wins": 4,
