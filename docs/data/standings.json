@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-27",
+  "lastFetched": "2026-12-28",
   "source": "ESPN standings API",
   "sourceLabel": "ESPN",
   "teams": {
@@ -93,11 +93,11 @@
     },
     "titans": {
       "wins": 3,
-      "losses": 11,
+      "losses": 12,
       "ties": 0,
       "divisionRank": 4,
       "division": "AFC South",
-      "streak": "W1"
+      "streak": "L1"
     },
     "broncos": {
       "wins": 11,
@@ -108,20 +108,20 @@
       "streak": "L1"
     },
     "chiefs": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
       "divisionRank": 2,
       "division": "AFC West",
-      "streak": "L2"
+      "streak": "W1"
     },
     "raiders": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0,
       "divisionRank": 3,
       "division": "AFC West",
-      "streak": "L2"
+      "streak": "W1"
     },
     "chargers": {
       "wins": 3,
@@ -229,11 +229,11 @@
     },
     "49ers": {
       "wins": 13,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
       "divisionRank": 1,
       "division": "NFC West",
-      "streak": "W7"
+      "streak": "L1"
     },
     "seahawks": {
       "wins": 10,
