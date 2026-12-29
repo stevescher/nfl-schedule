@@ -133,11 +133,11 @@
     },
     "giants": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1,
       "divisionRank": 1,
       "division": "NFC East",
-      "streak": "W1"
+      "streak": "L1"
     },
     "commanders": {
       "wins": 7,
@@ -172,12 +172,12 @@
       "streak": "W1"
     },
     "lions": {
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0,
       "divisionRank": 2,
       "division": "NFC North",
-      "streak": "W3"
+      "streak": "W4"
     },
     "vikings": {
       "wins": 10,
