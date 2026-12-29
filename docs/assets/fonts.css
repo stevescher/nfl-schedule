@@ -1,0 +1,17 @@
+/* Self-hosted so visitors' browsers never contact Google Fonts (OPUS-546).
+   Latin subset only. Archivo is a variable font: one file covers 500 to 800.
+   Licenses (SIL OFL 1.1) sit next to the font files. */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url('/assets/fonts/archivo-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/archivo-black-latin.woff2') format('woff2');
+}

@@ -24,6 +24,10 @@ existing one) gets added.
 - `docs/assets/team.css` and `docs/assets/team.js` are the shared page
   logic, used by every team page. Colors come from `data/teams.json` and
   are applied as CSS custom properties at runtime, no per-team CSS files.
+- `docs/assets/fonts.css` and `docs/assets/fonts/` serve Archivo and Archivo
+  Black from this site. Don't link Google Fonts from any page: it would send
+  each visitor's IP address to Google, which the privacy policy doesn't
+  disclose.
 - `docs/<slug>/index.html` is a small per-team shell (same markup for every
   team) that loads the shared assets and calls `initTeamPage('<slug>')`.
   This gives clean URLs (`nfl.stevescher.com/bills`) on GitHub Pages, which
