@@ -36,12 +36,12 @@
       "streak": "L9"
     },
     "bengals": {
-      "wins": 10,
+      "wins": 11,
       "losses": 5,
       "ties": 0,
       "divisionRank": 1,
       "division": "AFC North",
-      "streak": "W1"
+      "streak": "W2"
     },
     "steelers": {
       "wins": 8,
@@ -61,11 +61,11 @@
     },
     "ravens": {
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 1,
       "divisionRank": 4,
       "division": "AFC North",
-      "streak": "W1"
+      "streak": "L1"
     },
     "jaguars": {
       "wins": 11,
